@@ -5,20 +5,20 @@
 class Shoalcheck < Formula
   desc "Read-only Kubernetes preflight and audit: which change stops, and the why"
   homepage "https://github.com/shoalcheck/shoalcheck"
-  version "0.1.6"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.1.6/shoalcheck_0.1.6_darwin_amd64.tar.gz"
-      sha256 "bdbad84280b7840b21e39b5e89e84a99ca8c83284624a53629cee4950f71ace4"
+      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.2.0/shoalcheck_0.2.0_darwin_amd64.tar.gz"
+      sha256 "5fd8f127b91bd37f2166542f84373edc9a4537f181eeac6d72a85021434b350f"
 
       define_method(:install) do
         bin.install "shoalcheck"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.1.6/shoalcheck_0.1.6_darwin_arm64.tar.gz"
-      sha256 "969aaea1f1d4c1cec0d0eb58d1f5a43a86d509e6ac73ead69cb087bb4015b9d7"
+      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.2.0/shoalcheck_0.2.0_darwin_arm64.tar.gz"
+      sha256 "acc8b60e045655abd126bfac4959ed465bfee2e6084a039382ee457d256355ff"
 
       define_method(:install) do
         bin.install "shoalcheck"
@@ -28,15 +28,15 @@ class Shoalcheck < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.1.6/shoalcheck_0.1.6_linux_amd64.tar.gz"
-      sha256 "55612990e29b5b157b4f5f34d653bacd19f94e0e5f7b42e2245f26d1557cb325"
+      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.2.0/shoalcheck_0.2.0_linux_amd64.tar.gz"
+      sha256 "2c2430f7d35497eeb91f7526186804aa01c81cd329cd2e28a1f02759cbbbadc0"
       define_method(:install) do
         bin.install "shoalcheck"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.1.6/shoalcheck_0.1.6_linux_arm64.tar.gz"
-      sha256 "fa6427250f445bed0e86e62bcdf8aa05caf3d18360e6547193f0c79fb43fc4a3"
+      url "https://github.com/shoalcheck/shoalcheck/releases/download/v0.2.0/shoalcheck_0.2.0_linux_arm64.tar.gz"
+      sha256 "419854cf5a9bbebc6b4e35cd831f5e86e9d883d6adbeba619f04e8c0e8cad708"
       define_method(:install) do
         bin.install "shoalcheck"
       end
